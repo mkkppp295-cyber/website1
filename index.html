@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0b12">
+<meta name="description" content="Гармоника — пространство для изучения музыкальной гармонии, подбора аккордов и создания собственных музыкальных последовательностей.">
+<title>Гармоника — Находи гармонию. Создавай музыку</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav-wrap" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="Гармоника — в начало страницы">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18V5l11-2v13"/>
+          <ellipse cx="6" cy="18" rx="3" ry="2.5"/>
+          <ellipse cx="17" cy="16" rx="3" ry="2.5"/>
+          <path d="M3 9c1.1-1 1.1-3 0-4M21 9c-1.1-1-1.1-3 0-4"/>
+        </svg>
+      </span>
+      Гармоника
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Основная навигация">
+      <a href="#features">Возможности</a>
+      <a href="#how">Как это работает</a>
+      <a href="#examples">Примеры</a>
+      <a href="#audience">Для кого</a>
+      <a href="#builder" class="mobile-nav-cta">Попробовать</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#builder" class="btn btn-primary">Попробовать <span aria-hidden="true">↗</span></a>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navLinks">
+        <svg class="icon-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 01 / Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Музыкальная гармония — проще, чем кажется</span>
+        <h1 id="heroTitle">Находи <span class="gradient-text">гармонию.</span> Создавай музыку.</h1>
+        <p class="lead">Подбирай аккорды, исследуй музыкальную теорию и создавай последовательности для своих песен — в одном пространстве.</p>
+        <div class="hero-actions">
+          <a href="#builder" class="btn btn-primary">Попробовать бесплатно
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="#features" class="btn btn-secondary">Посмотреть возможности</a>
+        </div>
+        <div class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+          Для гитаристов, авторов песен и всех, кто хочет понимать музыку
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Пример интерфейса музыкального проекта">
+        <div class="visual-glow"></div>
+        <div class="studio">
+          <div class="studio-top">
+            <div class="studio-title">
+              <span class="studio-logo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></svg>
+              </span>
+              <div><strong>Моя первая песня</strong><span>Музыкальный проект · 4 аккорда</span></div>
+            </div>
+            <span class="studio-state"><i class="live-dot"></i>Концепт</span>
+          </div>
+          <div class="key-label">
+            <span class="small-label">Твоя последовательность</span>
+            <span class="key-chip">C major / Am</span>
+          </div>
+          <div class="hero-chords">
+            <div class="hero-chord active"><div class="chord-symbol">Am</div><div class="chord-degree">VI ступень</div></div>
+            <div class="hero-chord"><div class="chord-symbol">F</div><div class="chord-degree">IV ступень</div></div>
+            <div class="hero-chord"><div class="chord-symbol">C</div><div class="chord-degree">I ступень</div></div>
+            <div class="hero-chord"><div class="chord-symbol">G</div><div class="chord-degree">V ступень</div></div>
+          </div>
+          <div class="studio-bottom">
+            <div class="wave-head"><span>Визуальный ритм</span><span>4 такта · 4/4</span></div>
+            <div class="wave" aria-hidden="true">
+              <span style="height:22%"></span><span style="height:42%"></span><span style="height:62%"></span><span style="height:34%"></span><span style="height:85%"></span><span style="height:50%"></span><span style="height:28%"></span><span style="height:72%"></span><span style="height:45%"></span><span style="height:95%"></span><span style="height:61%"></span><span style="height:37%"></span><span style="height:78%"></span><span style="height:47%"></span><span style="height:25%"></span><span style="height:58%"></span><span style="height:86%"></span><span style="height:39%"></span><span style="height:65%"></span><span style="height:32%"></span><span style="height:73%"></span><span style="height:43%"></span><span style="height:89%"></span><span style="height:29%"></span><span style="height:52%"></span><span style="height:77%"></span><span style="height:35%"></span><span style="height:64%"></span><span style="height:92%"></span><span style="height:46%"></span><span style="height:30%"></span><span style="height:60%"></span><span style="height:82%"></span><span style="height:40%"></span><span style="height:68%"></span><span style="height:26%"></span>
+            </div>
+            <div class="mini-timeline">
+              <div class="timeline-label"><span>Дорожка аккордов</span><span>01 — 04</span></div>
+              <div class="timeline-row" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-note">
+          <span class="floating-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg></span>
+          <span><strong>Идея начинается здесь</strong><small>Один аккорд за другим</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="intro-strip">
+    <div class="container strip-inner">
+      <span class="strip-label">Музыка без лишних барьеров</span>
+      <div class="strip-items">
+        <span class="strip-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/></svg>Аккорды на виду</span>
+        <span class="strip-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Теория на практике</span>
+        <span class="strip-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18V6m5 12V9m5 9V4m5 14v-7"/></svg>Свобода эксперимента</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 02 / Problem and solution -->
+  <section class="section" id="problem" aria-labelledby="problemTitle">
+    <div class="container problem-grid">
+      <div class="problem-copy reveal">
+        <div class="section-head">
+          <span class="eyebrow">Меньше догадок — больше музыки</span>
+          <h2 id="problemTitle">Музыкальная теория должна <span class="gradient-text">помогать творить.</span></h2>
+          <p class="lead">Необязательно запоминать десятки правил, чтобы начать создавать музыку. Важно видеть связи между аккордами, слышать закономерности и пробовать собственные идеи.</p>
+        </div>
+        <figure class="problem-photo reveal delay-1">
+          <img src="images/guitar.webp" alt="Гриф акустической гитары крупным планом" loading="lazy">
+        </figure>
+      </div>
+      <div class="problem-list">
+        <article class="problem-item reveal">
+          <span class="problem-num">01 /</span>
+          <div><h3>Не знаешь, какой аккорд поставить следующим</h3><p>Идея есть, но подобрать продолжение наугад не всегда получается.</p><div class="solution-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>Исследуй совместимые аккорды</div></div>
+        </article>
+        <article class="problem-item reveal delay-1">
+          <span class="problem-num">02 /</span>
+          <div><h3>Теория кажется сложнее самой музыки</h3><p>Термины и правила трудно запомнить, когда непонятно, как они работают на практике.</p><div class="solution-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>Изучай гармонию на примерах</div></div>
+        </article>
+        <article class="problem-item reveal delay-2">
+          <span class="problem-num">03 /</span>
+          <div><h3>Есть мелодия, но не хватает гармонической идеи</h3><p>Хочется найти настроение песни, а не перебирать бесконечные варианты.</p><div class="solution-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>Экспериментируй с последовательностями</div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 / Features -->
+  <section class="section features" id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Инструменты для творчества</span>
+        <h2 id="featuresTitle">Всё необходимое для твоих <span class="gradient-text">музыкальных идей.</span></h2>
+        <p class="lead">От первого знакомства с тональностью до последовательности, которая может стать основой новой песни.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <span class="feature-index">01 — ИССЛЕДОВАНИЕ</span>
+          <h3>Подбор аккордов</h3>
+          <p>Исследуй аккорды в выбранной тональности и находи варианты для своей последовательности.</p>
+          <div class="feature-demo" aria-label="Пример карточек аккордов">
+            <div class="demo-chords">
+              <div class="demo-chord"><strong>C</strong><small>I · мажор</small></div>
+              <div class="demo-chord"><strong>Am</strong><small>VI · минор</small></div>
+              <div class="demo-chord"><strong>F</strong><small>IV · мажор</small></div>
+              <div class="demo-chord"><strong>G</strong><small>V · мажор</small></div>
+            </div>
+          </div>
+        </article>
+        <article class="feature-card reveal delay-1">
+          <span class="feature-index">02 — ПОНИМАНИЕ</span>
+          <h3>Изучение гармонии</h3>
+          <p>Разбирайся, как связаны аккорды и почему определённые сочетания создают разное настроение.</p>
+          <div class="feature-demo" aria-label="Схема ступеней до-мажорной тональности">
+            <div class="roman-demo">
+              <div class="roman-col"><div class="roman-bar" style="height:32px"></div><b>I</b><small>C</small></div>
+              <div class="roman-col"><div class="roman-bar" style="height:23px"></div><b>ii</b><small>Dm</small></div>
+              <div class="roman-col"><div class="roman-bar" style="height:27px"></div><b>iii</b><small>Em</small></div>
+              <div class="roman-col"><div class="roman-bar" style="height:37px"></div><b>IV</b><small>F</small></div>
+              <div class="roman-col"><div class="roman-bar" style="height:48px"></div><b>V</b><small>G</small></div>
+              <div class="roman-col"><div class="roman-bar" style="height:31px"></div><b>vi</b><small>Am</small></div>
+              <div class="roman-col"><div class="roman-bar" style="height:19px"></div><b>vii°</b><small>Bdim</small></div>
+            </div>
+          </div>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-index">03 — СОЗДАНИЕ</span>
+          <h3>Конструктор последовательностей</h3>
+          <p>Собирай последовательности, меняй порядок аккордов и ищи звучание своей будущей песни.</p>
+          <div class="feature-demo" aria-label="Пример дорожки аккордов">
+            <div style="width:100%">
+              <div class="small-label" style="margin-bottom:12px">CHORD TRACK / 4 BARS</div>
+              <div class="seq-demo">
+                <div class="seq-cell"><b>Am</b><small>01</small></div><span class="seq-arrow">→</span>
+                <div class="seq-cell"><b>F</b><small>02</small></div><span class="seq-arrow">→</span>
+                <div class="seq-cell"><b>C</b><small>03</small></div><span class="seq-arrow">→</span>
+                <div class="seq-cell"><b>G</b><small>04</small></div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="feature-card reveal delay-1">
+          <span class="feature-index">04 — ВДОХНОВЕНИЕ</span>
+          <h3>Идеи для песен</h3>
+          <p>Начинай с готовых гармонических примеров, а затем адаптируй их под собственную музыкальную задумку.</p>
+          <div class="feature-demo" aria-label="Примеры музыкальных настроений">
+            <div class="mood-demo">
+              <div class="mood-tile"><strong>Тёплый вечер</strong><span>C · G · Am · F</span><div class="mood-dots"><i></i><i></i><i></i><i></i></div></div>
+              <div class="mood-tile"><strong>Ностальгия</strong><span>Am · F · C · G</span><div class="mood-dots"><i></i><i></i><i></i><i></i></div></div>
+              <div class="mood-tile"><strong>Новый путь</strong><span>G · D · Em · C</span><div class="mood-dots"><i></i><i></i><i></i><i></i></div></div>
+              <div class="mood-tile"><strong>Тишина</strong><span>Am · G · F · Em</span><div class="mood-dots"><i></i><i></i><i></i><i></i></div></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 / Interactive chord builder -->
+  <section class="section builder-section" id="builder" aria-labelledby="builderTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Попробуй сам</span>
+        <h2 id="builderTitle">Собери свою первую <span class="gradient-text">последовательность.</span></h2>
+        <p class="lead">Выбирай аккорды, меняй их порядок и экспериментируй с гармонией прямо здесь.</p>
+      </div>
+      <div class="builder-panel reveal">
+        <div class="builder-top">
+          <div class="builder-project">
+            <span class="project-mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5m5 14V9m5 10V3m5 16V7"/></svg>
+            </span>
+            <div><strong>Новая идея</strong><span>Конструктор аккордных последовательностей</span></div>
+          </div>
+          <div class="builder-controls">
+            <div class="field">
+              <label for="keySelect">Тональность</label>
+              <div class="select-wrap">
+                <select id="keySelect">
+                  <option value="C">C major</option>
+                  <option value="G">G major</option>
+                  <option value="Am">A minor</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-secondary" id="resetBtn" type="button" title="Вернуть начальную последовательность">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Сбросить
+            </button>
+          </div>
+        </div>
+        <div class="builder-body">
+          <div class="builder-toolbar">
+            <span class="small-label"><i class="status-key"></i>ТВОЯ АККОРДНАЯ ДОРОЖКА</span>
+            <span class="key-display" id="activeKeyLabel">C MAJOR · 4 ПОЗИЦИИ</span>
+          </div>
+          <div class="sequence-grid" id="sequenceGrid" role="group" aria-label="Четыре позиции аккордной последовательности"></div>
+          <div class="builder-lower">
+            <div class="subpanel">
+              <div class="subpanel-head"><strong>Доступные аккорды</strong><span id="paletteLabel">C major</span></div>
+              <div class="palette" id="chordPalette" role="group" aria-label="Выбери аккорд для выбранной позиции"></div>
+              <p class="palette-hint">Сначала выбери позицию сверху, затем нажми на аккорд. Зелёным отмечены мажорные аккорды.</p>
+            </div>
+            <div class="subpanel">
+              <div class="subpanel-head"><strong>Выбери настроение</strong><span>Вдохновение</span></div>
+              <div class="mood-options" id="moodOptions" role="group" aria-label="Музыкальное настроение">
+                <button type="button" class="mood-option active" data-mood="soft" aria-pressed="true"><span><strong>Мягкое</strong><small>Спокойствие и плавность</small></span><span class="radio-mark"></span></button>
+                <button type="button" class="mood-option" data-mood="dreamy" aria-pressed="false"><span><strong>Мечтательное</strong><small>Воздушные сочетания</small></span><span class="radio-mark"></span></button>
+                <button type="button" class="mood-option" data-mood="energetic" aria-pressed="false"><span><strong>Энергичное</strong><small>Яркое движение вперёд</small></span><span class="radio-mark"></span></button>
+              </div>
+            </div>
+          </div>
+          <div class="builder-footer">
+            <div class="builder-footer-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
+              <span id="builderHint">Попробуй заменить один аккорд и посмотри, как меняется характер последовательности.</span>
+            </div>
+            <div class="builder-buttons">
+              <button type="button" class="btn btn-secondary" id="randomBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 3 5 0 0 5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>Случайная
+              </button>
+              <button type="button" class="btn btn-secondary" id="moveBtn" title="Поменять местами выбранный аккорд и следующий">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h14l-4-4M21 7l-4 4M17 17H3l4 4M3 17l4-4"/></svg>Переставить
+              </button>
+              <button type="button" class="btn btn-primary" id="copyBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>Скопировать аккорды
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="font-size:11px;margin:16px 2px 0">Это локальная интерактивная демонстрация. Она помогает исследовать последовательности, но не воспроизводит звук.</p>
+    </div>
+  </section>
+
+  <!-- 05 / Examples -->
+  <section class="section examples-section" id="examples" aria-labelledby="examplesTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Готовые гармонические идеи</span>
+        <h2 id="examplesTitle">Начни с идеи. <span class="gradient-text">Продолжи по-своему.</span></h2>
+        <p class="lead">Попробуй несколько последовательностей, которые помогут найти направление для новой песни.</p>
+      </div>
+      <div class="examples-grid">
+        <article class="example-card reveal">
+          <div class="example-top"><div><h3>Тёплый вечер</h3><p>Знакомое поп-звучание</p></div><span class="example-number">01 / 04</span></div>
+          <div class="example-chords"><div class="example-chord"><strong>C</strong></div><div class="example-chord"><strong>G</strong></div><div class="example-chord"><strong>Am</strong></div><div class="example-chord"><strong>F</strong></div></div>
+          <p class="example-character">Мягкое, светлое сочетание с лёгким оттенком ностальгии.</p>
+          <div class="example-bottom"><span class="key-chip">C major</span><button class="btn btn-secondary try-example" type="button" data-sequence="warm">Попробовать <span aria-hidden="true">↗</span></button></div>
+        </article>
+        <article class="example-card reveal delay-1">
+          <div class="example-top"><div><h3>Немного ностальгии</h3><p>Эмоциональное движение</p></div><span class="example-number">02 / 04</span></div>
+          <div class="example-chords"><div class="example-chord"><strong>Am</strong></div><div class="example-chord"><strong>F</strong></div><div class="example-chord"><strong>C</strong></div><div class="example-chord"><strong>G</strong></div></div>
+          <p class="example-character">Меланхоличная основа, которая постепенно раскрывается в мажоре.</p>
+          <div class="example-bottom"><span class="key-chip">A minor</span><button class="btn btn-secondary try-example" type="button" data-sequence="nostalgia">Попробовать <span aria-hidden="true">↗</span></button></div>
+        </article>
+        <article class="example-card reveal">
+          <div class="example-top"><div><h3>Дорога вперёд</h3><p>Открытое звучание</p></div><span class="example-number">03 / 04</span></div>
+          <div class="example-chords"><div class="example-chord"><strong>G</strong></div><div class="example-chord"><strong>D</strong></div><div class="example-chord"><strong>Em</strong></div><div class="example-chord"><strong>C</strong></div></div>
+          <p class="example-character">Энергичная последовательность для куплета или уверенного припева.</p>
+          <div class="example-bottom"><span class="key-chip">G major</span><button class="btn btn-secondary try-example" type="button" data-sequence="road">Попробовать <span aria-hidden="true">↗</span></button></div>
+        </article>
+        <article class="example-card reveal delay-1">
+          <div class="example-top"><div><h3>Тихая история</h3><p>Спокойствие и глубина</p></div><span class="example-number">04 / 04</span></div>
+          <div class="example-chords"><div class="example-chord"><strong>Am</strong></div><div class="example-chord"><strong>G</strong></div><div class="example-chord"><strong>F</strong></div><div class="example-chord"><strong>Em</strong></div></div>
+          <p class="example-character">Плавное нисходящее движение с задумчивым характером.</p>
+          <div class="example-bottom"><span class="key-chip">A minor</span><button class="btn btn-secondary try-example" type="button" data-sequence="quiet">Попробовать <span aria-hidden="true">↗</span></button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 / How it works -->
+  <section class="section" id="how" aria-labelledby="howTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Понятный путь</span>
+        <h2 id="howTitle">От идеи до последовательности — <span class="gradient-text">три шага.</span></h2>
+        <p class="lead">Не нужно начинать с толстого учебника. Начни с вопроса, на который хочется найти музыкальный ответ.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step-head"><span class="step-number">01</span><span class="step-symbol">KEY / MOOD</span></div>
+          <h3>Выбери направление</h3>
+          <p>Определи тональность или начни с настроения, которое хочешь передать.</p>
+        </article>
+        <article class="step reveal delay-1">
+          <div class="step-head"><span class="step-number">02</span><span class="step-symbol">EXPLORE</span></div>
+          <h3>Исследуй аккорды</h3>
+          <p>Посмотри, какие аккорды подходят друг к другу, и попробуй разные сочетания.</p>
+        </article>
+        <article class="step reveal delay-2">
+          <div class="step-head"><span class="step-number">03</span><span class="step-symbol">CREATE</span></div>
+          <h3>Собери последовательность</h3>
+          <p>Переставляй аккорды, сравнивай варианты и найди основу своей песни.</p>
+        </article>
+      </div>
+      <div style="margin-top:39px">
+        <a href="#builder" class="btn btn-secondary">Перейти к конструктору <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 / Audience -->
+  <section class="section" id="audience" style="background:linear-gradient(180deg,rgba(255,255,255,.012),transparent);border-top:1px solid rgba(255,255,255,.025)" aria-labelledby="audienceTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Для разных музыкальных путей</span>
+        <h2 id="audienceTitle">Музыка <span class="gradient-text">начинается по-разному.</span></h2>
+        <p class="lead">Неважно, давно ли ты играешь или только учишься понимать аккорды.</p>
+      </div>
+      <div class="audience-grid">
+        <article class="audience-card reveal">
+        <div class="audience-visual audience-visual--photo" aria-hidden="true">
+          <img src="images/mixer.webp" alt="" loading="lazy">
+        </div>
+          <h3>Для гитаристов</h3>
+          <p>Находи аккорды для песен, экспериментируй с последовательностями и расширяй свой музыкальный словарь.</p>
+        </article>
+        <article class="audience-card reveal delay-1">
+          <div class="audience-visual" aria-hidden="true"><div class="audience-orbit"><div class="orbit-core"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></svg></div></div></div>
+          <h3>Для авторов песен</h3>
+          <p>Ищи гармоническую основу для куплетов и припевов, когда мелодия уже есть, а аккорды ещё не найдены.</p>
+        </article>
+        <article class="audience-card reveal delay-2">
+          <div class="audience-visual" aria-hidden="true"><div class="note-bars"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+          <h3>Для начинающих</h3>
+          <p>Изучай тональности, аккорды и гармонические связи на конкретных примерах, а не только по учебнику.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 / Final CTA -->
+  <section class="cta-section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-panel reveal">
+        <img class="cta-bg" src="images/piano.webp" alt="" aria-hidden="true" loading="lazy">
+        <span class="eyebrow">Твоё творчество начинается здесь</span>
+        <h2 id="ctaTitle">Твоя следующая песня начинается <span class="gradient-text">с одного аккорда.</span></h2>
+        <p class="lead">Исследуй гармонию, пробуй новые сочетания и превращай музыкальные идеи в последовательности.</p>
+        <button type="button" class="btn btn-primary" id="ctaBuilderBtn">Создать последовательность
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </button>
+        <span class="cta-note">Начни экспериментировать прямо на этой странице</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 09 / Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></svg></span>
+          Гармоника
+        </a>
+        <p>Находи гармонию. Создавай музыку.</p>
+      </div>
+      <nav class="footer-links" aria-label="Навигация в подвале">
+        <a href="#features">Возможности</a>
+        <a href="#builder">Конструктор</a>
+        <a href="#examples">Примеры</a>
+        <a href="#how">Как это работает</a>
+        <a href="#audience">Для кого</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="currentYear">2026</span> Гармоника</span>
+      <span>Концепт музыкального инструмента для творчества</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="toast-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+  <span id="toastText">Последовательность обновлена</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
